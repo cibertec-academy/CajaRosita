@@ -25,51 +25,7 @@ public class Ejercicio01 {
 
 	/**
 	 * Launch the application.
-	 */
-	public static void main(String[] args) {
-		EventQueue.invokeLater(new Runnable() {
-			public void run() {
-				try {
-					Ejercicio01 window = new Ejercicio01();
-					window.frmMochilaByGian.setVisible(true);
-				} catch (Exception e) {
-					e.printStackTrace();
-				}
-			}
-		});
-	}
-
-	/**
-	 * Create the application.
-	 */
-	public Ejercicio01() {
-		initialize();
-	}
-
-	/**
-	 * Initialize the contents of the frame.
-	 */
-	private void initialize() {
-		frmMochilaByGian = new JFrame();
-		frmMochilaByGian.setTitle("Mochila by Gian Carlo Quiroz");
-		frmMochilaByGian.setBounds(100, 100, 450, 300);
-		frmMochilaByGian.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		frmMochilaByGian.getContentPane().setLayout(null);
-		
-		lblNewLabel = new JLabel("Modelo");
-		lblNewLabel.setBounds(10, 11, 46, 14);
-		frmMochilaByGian.getContentPane().add(lblNewLabel);
-		
-		lblNewLabel_1 = new JLabel("Cantidad");
-		lblNewLabel_1.setBounds(10, 36, 63, 14);
-		frmMochilaByGian.getContentPane().add(lblNewLabel_1);
-		
-		comboBox = new JComboBox();
-		comboBox.setModel(new DefaultComboBoxModel(new String[] {"Sherman", "Faguo", "Aldo", "Suburban"}));
-		comboBox.setBounds(83, 7, 146, 22);
-		frmMochilaByGian.getContentPane().add(comboBox);
-		
-		textField = new JTextField();
+	 */w JTextField();
 		textField.setBounds(83, 33, 146, 20);
 		frmMochilaByGian.getContentPane().add(textField);
 		textField.setColumns(10);
